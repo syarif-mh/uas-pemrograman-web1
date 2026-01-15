@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Try Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+    <style>
+        a {
+            text-decoration: none;
+            color: black;
+        }
+        a:hover {color: aquamarine;}
+    </style>
+  </head>
+  <body>
+    <section id="menu">
+        <nav class="navbar navbar-expand-lg fixed-top" style="background-color: aquamarine;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Our Product
+                    </a>
+                    <ul class="dropdown-menu" style="background-color: aquamarine;">
+                        <li><a class="dropdown-item" href="./course.html">Course</a></li>
+                        <li><a class="dropdown-item" href="./software.html">Software</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="index.html#produk">Produk terlaris</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="index.html#kontak">Contact Us</a>
+                </li>
+                <!-- <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                </li> -->
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+            </div>
+        </div>
+        </nav>
+    </section>
+    <div class="container">
+        <section id="isi">
+            <h2 style="text-align: center; margin-top: 80px; font-weight: 700;">Our Softwares!</h2>
+            <div class="container text-center">
+            <div class="row row-cols-4">
+                <div class="col"><img src="./image/image2.jpeg" alt="" width="100%" style="border-radius: 16px; margin-bottom: 24px; border: 3px solid aquamarine;"></div>
+                <div class="col"><img src="./image/image2.jpeg" alt="" width="100%" style="border-radius: 16px; margin-bottom: 24px; border: 3px solid aquamarine;"></div>
+                <div class="col"><img src="./image/image2.jpeg" alt="" width="100%" style="border-radius: 16px; margin-bottom: 24px; border: 3px solid aquamarine;"></div>
+                <div class="col"><img src="./image/image2.jpeg" alt="" width="100%" style="border-radius: 16px; margin-bottom: 24px; border: 3px solid aquamarine;"></div>
+                <div class="col"><img src="./image/image2.jpeg" alt="" width="100%" style="border-radius: 16px; margin-bottom: 40px; border: 3px solid aquamarine;"></div>
+                <div class="col"><img src="./image/image2.jpeg" alt="" width="100%" style="border-radius: 16px; margin-bottom: 40px; border: 3px solid aquamarine;"></div>
+                <div class="col"><img src="./image/image2.jpeg" alt="" width="100%" style="border-radius: 16px; margin-bottom: 40px; border: 3px solid aquamarine;"></div>
+                <div class="col"><img src="./image/image2.jpeg" alt="" width="100%" style="border-radius: 16px; margin-bottom: 40px; border: 3px solid aquamarine;"></div>
+            </div>
+            </div>
+        </section>
+    </div>
+    <section id="footer">
+        <nav class="navbar" style="background-color: aquamarine; height: 50px; ">
+            <div class="container-fluid justify-content-center">
+                <span class="navbar-brand mb-0 h1">Copywright &copy; December 2025</span>
+            </div>
+        </nav>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+  </body>
+</html>
